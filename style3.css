@@ -1,0 +1,93 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f0f3f7; /* Pure black/dark charcoal background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Calculator Container - Dark Neumorphic Look */
+.calculator {
+    background: #232830; /* Dark premium background for the calculator */
+    width: 340px;
+    padding: 30px 25px;
+    border-radius: 30px;
+    /* Dark theme soft shadows jo frame ko modern 3D look dete hain */
+    box-shadow: 12px 12px 24px #121519, 
+                -12px -12px 24px #343b47;
+}
+
+/* Display Input Box */
+#inputBox {
+    width: 100%;
+    height: 90px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 45px;
+    text-align: right;
+    padding: 10px;
+    color: #7be101; /* Wahi same bright green color display text ke liye */
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+/* Buttons Grid Layout */
+.calculator div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Standard Buttons - Dark Soft Round Circles */
+button {
+    width: 55px;
+    height: 55px;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 600;
+    color: #a0a5b5; /* Same soft grey font color for numbers */
+    background: #232830; /* Matches the calculator body */
+    cursor: pointer;
+    /* Dark theme 3D Soft Pop-out Shadow effect */
+    box-shadow: 6px 6px 12px #121519, 
+                -6px -6px 12px #343b47;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Click Effect (Button pressed inside look for dark theme) */
+button:active {
+    box-shadow: inset 4px 4px 8px #121519, 
+                inset -4px -4px 8px #343b47;
+    transform: scale(0.96);
+}
+
+/* Operator Buttons (AC, DEL, %, /, *, -, +) */
+.operator {
+    color: #7be101; /* Wahi same bright green color operators ke liye */
+}
+
+/* Equal Button - Orange Highlight */
+.equalBtn {
+    background: #ff7a00; /* Same eye-catching orange background */
+    color: #ffffff; /* White text for equal sign */
+    /* Glowing shadow effect in the dark */
+    box-shadow: 6px 6px 16px rgba(255, 122, 0, 0.25), 
+                -6px -6px 12px #343b47;
+}
+
+/* Equal button click effect */
+.equalBtn:active {
+    box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.4);
+}
